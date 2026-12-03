@@ -6,7 +6,9 @@
 
 ## 下载
 
-前往 [Releases](../../releases) 下载最新版 `YuketangFenjue.exe`。
+前往 **[Releases](../../releases/latest)** 下载最新版 `YuketangFenjue.exe`。
+
+> 二进制文件通过 Releases 分发，Git 仓库本身不存放可执行文件。
 
 ## 运行
 

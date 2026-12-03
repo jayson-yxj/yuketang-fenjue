@@ -11,10 +11,9 @@
 !/LICENSE
 
 # --- 编译产物目录 ---
-!/dist/
-# dist 下只公开 exe;运行时数据(登录 Cookie、题库、导出文件)绝不入库
-/dist/*
-!/dist/YuketangFenjue.exe
+# 二进制不再入库,统一通过 GitHub Releases 分发
+#(历史上曾提交过 dist/YuketangFenjue.exe,已在 v1.0.0 中移除)
+/dist/
 
 # ============================================================
 #  以下是显式兜底:即便上面的规则被改动,这些敏感内容也永不提交
@@ -30,6 +29,7 @@ ai_config.json
 assign_status.json
 tasks.json
 data/
+*.exe
 
 # 源码与工程文件
 app/
