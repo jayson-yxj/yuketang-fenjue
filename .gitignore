@@ -14,7 +14,7 @@
 !/dist/
 # dist 下只公开 exe;运行时数据(登录 Cookie、题库、导出文件)绝不入库
 /dist/*
-!/dist/YuketangReviewer.exe
+!/dist/YuketangFenjue.exe
 
 # ============================================================
 #  以下是显式兜底:即便上面的规则被改动,这些敏感内容也永不提交
