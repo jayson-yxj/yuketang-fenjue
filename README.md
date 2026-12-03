@@ -49,14 +49,23 @@
 
 ## 许可
 
-本项目采用**非商业使用许可**（详见 [LICENSE](LICENSE)）：
+本项目采用 **Apache License 2.0**（详见 [LICENSE](LICENSE)）。
 
-- ✅ 可以免费下载、使用、备份、原样分享
-- ❌ **禁止任何商业用途** —— 不得销售、出租、收费分发，不得作为付费产品或付费服务的组成部分，不得用于商业培训与咨询
-- ❌ 不得移除版权声明与许可协议
-- 如需商业授权，请通过 [Issue](../../issues) 联系作者
+- ✅ 可自由使用、修改、分发，**包括商业用途**
+- ✅ 可闭源集成到自己的产品中
+- ⚠️ 需保留版权声明与许可证副本
+- ⚠️ 修改过的文件需注明改动
+- ⚠️ 不得使用作者姓名或项目名称为你的衍生产品背书
 
-> 该许可允许自由使用但明确禁止商用，属于 "source-available"（源可用），而非 OSI 定义的开源许可证。
+```
+Copyright 2026 Yang Xiaojie
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+```
 
 ## 反馈
 
